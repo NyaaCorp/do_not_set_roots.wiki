@@ -32,8 +32,8 @@ V2:
 - If the player is not moving "enough" you start to make roots
 - There is a delay in the movement system that depends on how many roots the character has set.
   - Making roots is a 3 step process:
-    0. No roots (0%): the player is moving
-    1. Initial formation (1-50%): The player movement is delayed
+    0. No roots (0%-10%): the player is moving
+    1. Initial formation (10-50%): The player movement is delayed
     2. Mid formation (51%-99%): The player must break the roots before to be able to move again
     3. Final formation (100%): Game over, you set the roots and you die in that position
 - The player take damage when touched by obstacles
