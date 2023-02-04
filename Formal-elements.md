@@ -37,6 +37,10 @@ V2:
     2. Mid formation (51%-99%): The player must break the roots before to be able to move again
     3. Final formation (100%): Game over, you set the roots and you die in that position
 - The player take damage when touched by obstacles
+- Bad game over: When the player is damaged it is destroyed (bad game over)
+- Good game over: When the player reaches 100% roots in a "bad spot" (= dirt without weed, flowers, trees etc) the plants will die because of lack of nutriments
+  - When the player dies in a good game over the dead position is saved and the tree became a broken trees that can be used as platform to reach higher places in the map
+
 
 ## Resources
 
