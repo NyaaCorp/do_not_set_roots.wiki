@@ -37,3 +37,26 @@ V2:
     2. Mid formation (51%-99%): The player must break the roots before to be able to move again
     3. Final formation (100%): Game over, you set the roots and you die in that position
 - The player take damage when touched by obstacles
+
+## Resources
+
+- Stamina for break roots
+
+V2.0.0
+
+Ammo:
+- Leaves to shoot enemies
+- Flowers to shoot enemies
+- Fruits to destroy walls
+
+Ammo can be recharged using water that can be accessed setting some roots
+
+## Conflits
+
+### Obstacles
+
+- Saws
+- Spykes
+- Walls
+- Indigenous people -> with flowers
+- Breakable boxes -> with fruits
