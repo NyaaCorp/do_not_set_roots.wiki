@@ -1,11 +1,39 @@
 # Formal elements
 
+Here are listed all the details about formal elements
+
 ## Players
 
+- Single player
+
+V2: add mode
+
+- 2 players
+  - Coop
+  - Race (who finish first)
 
 ## Objective
 
+- Rescue: reach an healty place to make roots
+- Escape: Do not set roots (keep moving or you'll become a tree in an unhealty environment and it's game over)
 
 ## Procedures
 
+- Movement: arrows or sticks to move left or right
+- Jump: press button "A" to jump
+- Break the roots: Push Triggers repeatedly and alternately
+
+V2:
+- Shoot: Use button "B" to shoot leaves/flower/fruits
+- Swap weapon: Use button "Y" to change weapon
+
 ## Rules
+
+- If the player is not moving "enough" you start to make roots
+- There is a delay in the movement system that depends on how many roots the character has set.
+  - Making roots is a 3 step process:
+    0. No roots (0%): the player is moving
+    1. Initial formation (1-50%): The player movement is delayed
+    2. Mid formation (51%-99%): The player must break the roots before to be able to move again
+    3. Final formation (100%): Game over, you set the roots and you die in that position
+- The player take damage when touched by obstacles
